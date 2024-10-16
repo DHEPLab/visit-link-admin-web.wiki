@@ -505,18 +505,18 @@ You can enter the module name in the search box to search for it.
  Pregnancy Days to Month Conversion Table / Days Since Birth to Month Conversion Table
 
   | Days to Due Date | Pregnancy ( Unborn Days) | Days Since Born | Born (Month) |
-  |---------------|--------------------------|-----------------|--------------|
-  | 0-30          | 280-251                  | 0-30            | 1            |
-  | 31-50         | 250-221                  | 31-60           | 2            |
-  | 61-90         | 220-191                  | 61-90           | 3            |
-  | 91-120        | 190-161                  | 91-120          | 4            |
-  | 121-150       | 160-131                  | 121-150         | 5            |
-  | 151-180       | 130-101                  | 151-180         | 6            |
-  | 181-210       | 100-71                   | 181-210         | 7            |
-  |               |                          | 211-240         | 8            |
-  |               |                          | 241-270         | 9            |
-  |               |                          | 271-300         | 10           |
-  |     |        |         | This continues up to the 18th month. |
+  |---------------|--------------------------|--------------|--------------|
+  | 0-30          | 280-251                  | 0-30         | 1            |
+  | 31-50         | 250-221                  | 31-60        | 2            |
+  | 61-90         | 220-191                  | 61-90        | 3            |
+  | 91-120        | 190-161                  | 91-120       | 4            |
+  | 121-150       | 160-131                  | 121-150      | 5            |
+  | 151-180       | 130-101                  | 151-180      | 6            |
+  | 181-210       | 100-71                   | 181-210      | 7            |
+  |               |                          | 211-240      | 8            |
+  |               |                          | 241-270      | 9            |
+  |               |                          | 271-300      | 10           |
+  |     |        |    This continues up to the 18th month.   | |
 * Add Module: You can add a module by entering the module number. This can be done by selecting from a dropdown list or by directly typing in the text box.
 * Add Survey: Insert the survey, so that CHW will see it in session on app.
 * Add SMS/Text Survey Link: (This feature is not yet available.)
